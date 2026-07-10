@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My little babyyy diyan....❤️</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#87CEFA,#B0E0E6);
+text-align:center;
+overflow-x:hidden;
+}
+
+.page{
+display:none;
+padding:30px;
+}
+
+.active{
+display:block;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+background:#2196F3;
+color:white;
+border:none;
+border-radius:25px;
+cursor:pointer;
+margin-top:20px;
+}
+
+input{
+padding:12px;
+width:250px;
+font-size:18px;
+border-radius:20px;
+border:1px solid #ccc;
+margin-top:20px;
+}
+
+img{
+width:300px;
+border-radius:20px;
+margin-top:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+.message{
+background:white;
+width:80%;
+margin:20px auto;
+padding:20px;
+border-radius:20px;
+line-height:1.8;
+font-size:18px;
+}
+
+footer{
+margin-top:30px;
+font-size:22px;
+color:white;
+padding:20px;
+}
+
+.heart{
+position:fixed;
+font-size:25px;
+animation:float 5s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-100px);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Page 1 -->
+
+<div id="page1" class="page active">
+
+<h1>👶 Welcome My kinni marmayaaa 💙</h1>
+
+<p>A little surprise made with all my love...</p>
+
+<button onclick="next1()">Agree 💙</button>
+
+</div>
+
+<!-- Page 2 -->
+
+<div id="page2" class="page">
+
+<h2>💖 What is my cute little marmaya's nickname?</h2>
+
+<input type="text" id="nickname" placeholder="Enter nickname">
+
+<br>
+
+<button onclick="next2()">Continue ❤️</button>
+
+</div>
+
+<!-- Page 3 -->
+
+<div id="page3" class="page">
+
+<h1 id="title"></h1>
+
+<!-- Replace the link below with your own image URL -->
+
+<img src="fea939a6-b149-4821-9b24-8a0f5b33c439.jpg" alt="Baby">
+
+<div class="message">
+
+<h2>My Sweet Marmayee.... 💙</h2>
+
+<p>
+You are the most precious gift in my life. Your smile fills my heart with happiness every single day. Watching you grow is the greatest blessing I could ever ask for.
+
+No matter how big you become, you will always be my little boy. I promise to love you, protect you, and support you forever.
+
+I love you endlessly. ❤️
+</p>
+
+</div>
+
+<footer>💙 Forever My Little Bangaruuuu 💙</footer>
+
+</div>
+
+<script>
+
+function next1(){
+document.getElementById("page1").classList.remove("active");
+document.getElementById("page2").classList.add("active");
+}
+
+function next2(){
+
+let name=document.getElementById("nickname").value;
+
+if(name==""){
+alert("Please enter a nickname.");
+return;
+}
+
+document.getElementById("title").innerHTML="I Love You, "+name+" 💙";
+
+document.getElementById("page2").classList.remove("active");
+document.getElementById("page3").classList.add("active");
+
+}
+
+setInterval(function(){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="💙";
+
+h.style.left=Math.random()*100+"%";
+
+document.body.appendChild(h);
+
+setTimeout(function(){
+h.remove();
+},5000);
+
+},400);
+
+</script>
+
+</body>
+</html>
